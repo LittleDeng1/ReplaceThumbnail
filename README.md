@@ -1,2 +1,5 @@
 # ReplaceThumbnail
-Replace thumbnail from Soundcloud and Apple Music
+Replace thumbnail from Soundcloud and Ben Dodson's Apple Music Artwork Finder, made by Google Gemini
+
+Demo for Ben Dodson's Apple Music Artwork Finder:
+![Demo for Ben Dodson's Apple Music Artwork Finder](demo1.png)
